@@ -35,6 +35,14 @@ The acceptable inputs for the prompt are:
 
 If you input an invalid input the following message will be output "Unknown command, please enter a specified functionality.". You will then be prompted again for input. 
 ## Parse Mode  
+In Parse Mode you will see the following prompt "Please input the file path of your XMDL file for parsing:". You must enter the full file path for the XMDL file you would like to parse.  
+- If you enter a file path that does not exist, you will recieve the error message "File path does not exist, or does not lead to a file." before being returned to the main menu. You can utilise this error to return back to the main menu.  
+- If the resulting file is not of type XMDL, you will recieve the error message "Specified file is not of type 'XMDL'." before being returned to the main menu.  
+If a file of type XMDL is input, and the file exists, SofTest will then parse the file line-by-line. SofTest outputs the result of parsing for each non-empty line, identifying if part of an X-Machine has been found or if the line is invalid. Below is an example of these outputs:  
+![Image showing SofTest parse mode output](https://user-images.githubusercontent.com/30243961/166870941-95c6a47d-2e38-4ae3-9e25-3897a607d206.png)
+Once Parse Mode has been executed, you will be returned to the main menu.  
+
+
 ## Test/Generate Mode  
 ## View Mode  
   
