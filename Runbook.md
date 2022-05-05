@@ -32,6 +32,7 @@ The acceptable inputs for the prompt are:
 - **Generate** - This will allow you to Generate tests for an X-Machine, via Test Mode (StreamX.class)
 - **View** - This will allow you to view previous tests, via View Mode (TestViewer.class)
 - **Exit** - This will terminate SofTest.  
+
 If you input an invalid input the following message will be output "Unknown command, please enter a specified functionality.". You will then be prompted again for input. 
 ## Parse Mode  
 ## Test/Generate Mode  
