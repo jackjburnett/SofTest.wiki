@@ -22,5 +22,11 @@ To build the project yourself, rather than utilising the pre-built jar, follow t
 2. Open command line and change the directory (via cd 'fileDirectory') to the SofTest folder.
 3. Enter the command 'mvn clean install'
 If you recieve the error "*'mvn' is not recognized as an internal or external command, operable program or batch file.*" you need to install Maven. You can [Download Maven here](https://maven.apache.org/download.cgi), with [Installation Instructions here](https://maven.apache.org/install.html).
+
+# How to use SofTest  
+## Main Menu  
+## Parse Mode  
+## Test/Generate Mode  
+## View Mode  
   
 [1]: Full Java System Requirements can be found [here](https://java.com/en/download/help/sysreq.html).
