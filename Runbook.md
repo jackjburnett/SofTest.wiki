@@ -54,12 +54,15 @@ The prompt "Would you like to simplify these results?" will appear, check [View 
 Once Test Mode has been executed, you will be returned to the main menu. 
 
 ## View Mode  
+### View  
 In View Mode you will see the following prompt "Please input the file path of your SofTest file containing test results:". You must enter the full file path for the SofTest file you would like to parse.  
 - If you enter a file path that does not exist, you will recieve the error message "File path does not exist, or does not lead to a file." before being returned to the main menu. You can utilise this error to return back to the main menu.  
 - If the resulting file is not of type SofTest, you will recieve the error message "Specified file is not of type 'SofTest'." before being returned to the main menu.  
   
 If a file of type SofTest is input, and the file exists, SofTest will load the test results from that file. The results will be shown as the type of result, followed by the value. Below is an example of a loaded test file:   
 ![Image showing SofTest view mode output](https://user-images.githubusercontent.com/30243961/166872809-9ffb5062-5525-480e-8b48-2d31d910876f.png)  
+  
+### Simplify  
 The prompt "Would you like to simplify these results?" will then appear. The accepted inputs are Y or yes, not case sensitive; any other inputs will return you to the main menu. A simplified test will provide direction on how to rectify the issue, below is an example for a Missing state simplification:  
 ![Image showing SofTest simplification mode output](https://user-images.githubusercontent.com/30243961/166873467-ed1586ce-e730-4a53-a0d5-025ca1cd93f5.png)  
 Once View Mode has been executed, you will be returned to the main menu.  
