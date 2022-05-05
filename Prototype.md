@@ -4,8 +4,9 @@
 SofTest was planned to have a GUI, and a central File Manager class that managed all file interactions. Due to time constraints and client feedback, the GUI was cut and file management was integrated into each class that required it. An XMachine class was created that is utilised within all classes to provide the model formal specifications of Stream X-Machines.
 
 # Command Line Interface
-The prototype for the Command Line Interface was developed using [cli-output](https://pradyunsg.me/cli-output/). This tool allows for command line states to be modeled and depicted using an online tool. The following inputs were used for prototype modelling:  
-## Parsing Mode:  
+The prototype for the Command Line Interface was developed using [cli-output](https://pradyunsg.me/cli-output/). This tool allows for command line states to be modeled and depicted using an online tool. 
+## CLI-output testing
+### Parsing Mode:  
 `Please enter your file directory:`  
 `+++`  
 `File not found.`  
@@ -29,7 +30,7 @@ The prototype for the Command Line Interface was developed using [cli-output](ht
 `Line 2`  
 `Line 8`  
   
-## Testing Mode:
+### Testing Mode:
 `Please enter your file directory:`  
 `+++`  
 `File not found. `  
@@ -86,3 +87,6 @@ The prototype for the Command Line Interface was developed using [cli-output](ht
 `state x, state y`  
 `+++`  
 `Would you like to save the tests?`  
+  
+## User Acceptance
+Focus groups generally found the design simplistic to use, and identified that the proposed interface did not overwhelm the users. Many potential users said they would have preferred a traditional GUI instead.
