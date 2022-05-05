@@ -50,7 +50,7 @@ In Parse Mode you will see the following prompt "Please input the file path of y
   
 If a file of type XMDL is input, and the file exists, SofTest will parse the file (using Silent Parse Mode) and test the results. The results are then passed to View Mode where they are output. The results will be shown as the type of result, followed by the value. Below is an example of an 'Inaccessible state' test result:  
 ![Image showing SofTest test mode output](https://user-images.githubusercontent.com/30243961/166871357-9346ad91-8e09-408c-9ffe-267fc5d5a662.png)  
-The prompt "Would you like to simplify these results?" will appear, check [View Mode]() for further information on this prompt.  
+The prompt "Would you like to simplify these results?" will appear, check [View Mode](https://github.com/jackjburnett/SofTest/wiki/Runbook#view-mode) for further information on this prompt.  
 Once Test Mode has been executed, you will be returned to the main menu. 
 
 ## View Mode  
