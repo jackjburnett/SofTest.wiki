@@ -17,5 +17,10 @@
 - SofTest utilises [JUnit 5.8.2](https://junit.org/junit5/docs/snapshot/release-notes/#release-notes-5.8.1) to assist with testing functionalities. 
 
 # Building the Project
-
+To build the project yourself, rather than utilising the pre-built jar, follow these steps:  
+1. [Download the main branch ZIP](https://github.com/jackjburnett/SofTest/archive/refs/heads/main.zip), or [Open the main branch with GitHub Desktop](x-github-client://openRepo/https://github.com/jackjburnett/SofTest). If you download main branch as a ZIP, extract it.  
+2. Open command line and change the directory (via cd 'fileDirectory') to the SofTest folder.
+3. Enter the command 'mvn clean install'
+If you recieve the error "*'mvn' is not recognized as an internal or external command, operable program or batch file.*" you need to install Maven. You can [Download Maven here](https://maven.apache.org/download.cgi), with [Installation Instructions here](https://maven.apache.org/install.html).
+  
 [1]: Full Java System Requirements can be found [here](https://java.com/en/download/help/sysreq.html).
