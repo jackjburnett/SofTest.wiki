@@ -1,7 +1,6 @@
 # Core Functionality  
 
 The following features are not present in SofTest 1.0 and are planned for SofTest 1.1:  
-- Test Simplification  
 - Save tests to .SofTest file
 - Complete, and enable, method to minise X-Machine  
 
