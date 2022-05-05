@@ -1,48 +1,16 @@
 |Requirement                                   | Implemented? |  Planned?|
 ---------------------------------------------- | ------------ | ---------|
-|The system must model a formal specification  |   Yes        |   N/A    |
-|using a state-counting approach for a program.|              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The system must generate test cases using a   |   Yes        |   N/A    |
-|state-counting approach for a program.        |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The test cases should identify any missing    |              |          |
-|states within the modelled formal             |    No        |    Yes   |
-|specification of a program.                   |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The test cases should identify any extra      |              |          |
-|states within the modelled formal             |    No        |    Yes   |
-|specification of a program.                   |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The test cases should identify any missing    |              |          |
-|transitions within the modelled formal        |    No        |    Yes   |
-|specification of a program.                   |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The test cases should identify any extra      |              |          |
-|transitions within the modelled formal        |    No        |    Yes   |
-|specification of a program.                   |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The test cases should identify any faulty(I/O)|              |          |
-|transitions within the modelled formal        |    No        |    Yes   |
-|specification of a program.                   |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|All system should be developed for universal  |              |          |
-|usage, utilising universal runtimes and       |    Yes       |    N/A   |
-|encoding.                                     |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The system should identify errors in formal   |     Yes      |    N/A   |
-|specifications.                               |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The system should allow the user to check for |     Yes      |    N/A   |
-|errors in formal specifications.              |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
+|The system must model a formal specification using a state-counting approach for a program. |   Yes        |   N/A    |
+|The system must generate test cases using a state-counting approach for a program.   |   Yes        |   N/A    |
+|The test cases should identify any missingstates within the modelled formal specification of a program.   |                  No        |    Yes   |
+|The test cases should identify any extra states within the modelled formal specification of a program.|    No        |    Yes   |
+|The test cases should identify any missing transitions within the modelled formal specification of a program.       |    No        |    Yes   |
+|The test cases should identify any extra transitions within the modelled formal specification of a program. |    No        |    Yes   |
+|The test cases should identify any faulty(I/O) transitions within the modelled formal specification of a program.|    No        |    Yes   |
+|All system should be developed for universal usage, utilising universal runtimes and encoding. |    Yes       |    N/A   |
+|The system should identify errors in formal specifications.  |     Yes      |    N/A   |
+|The system should allow the user to check for errors in formal specifications. |     Yes      |    N/A   |
 |The system must accept .xmdl files.           |     Yes      |    N/A   |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
 |The system must accept .softest files.        |     Yes      |    N/A   |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The system could allow the user to model an   |     No       |    Yes   |
-|X-Machine within the software                 |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
-|The system could allow the user to ‘simplify’ |     Yes      |    N/A   |
-|test results into non-technical language.     |              |          |
-|  -   -   -   -   -   -   -   -   -   -   -   |  -   -   -   | -   -   -|
+|The system could allow the user to model an X-Machine within the software.   |     No       |    Yes   |
+|The system could allow the user to ‘simplify’ test results into non-technical language. |     Yes      |    N/A   |
