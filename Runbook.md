@@ -44,7 +44,7 @@ If a file of type XMDL is input, and the file exists, SofTest will then parse th
 Once Parse Mode has been executed, you will be returned to the main menu.  
 
 ## Test/Generate Mode  
-In Parse Mode you will see the following prompt "Please input the file path of your XMDL file for test generation:". You must enter the full file path for the XMDL file you would like to parse.  
+In Test Mode you will see the following prompt "Please input the file path of your XMDL file for test generation:". You must enter the full file path for the XMDL file you would like to parse.  
 - If you enter a file path that does not exist, you will recieve the error message "File path does not exist, or does not lead to a file." before being returned to the main menu. You can utilise this error to return back to the main menu.  
 - If the resulting file is not of type XMDL, you will recieve the error message "Specified file is not of type 'XMDL'." before being returned to the main menu.  
   
@@ -54,5 +54,9 @@ The prompt "Would you like to simplify these results?" will appear, check [View 
 Once Test Mode has been executed, you will be returned to the main menu. 
 
 ## View Mode  
+In Parse Mode you will see the following prompt "Please input the file path of your XMDL file for test generation:". You must enter the full file path for the XMDL file you would like to parse.  
+- If you enter a file path that does not exist, you will recieve the error message "File path does not exist, or does not lead to a file." before being returned to the main menu. You can utilise this error to return back to the main menu.  
+- If the resulting file is not of type XMDL, you will recieve the error message "Specified file is not of type 'XMDL'." before being returned to the main menu.
   
+#Footnotes    
 [1]: Full Java System Requirements can be found [here](https://java.com/en/download/help/sysreq.html).
