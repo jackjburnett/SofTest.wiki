@@ -2,7 +2,7 @@
 ---------------------------------------------- | ------------ | ---------|
 |The system must model a formal specification using a state-counting approach for a program. |   Yes        |   N/A    |
 |The system must generate test cases using a state-counting approach for a program.   |   Yes        |   N/A    |
-|The test cases should identify any missingstates within the modelled formal specification of a program.   |                  No        |    Yes   |
+|The test cases should identify any missing states within the modelled formal specification of a program.   |                  No        |    Yes   |
 |The test cases should identify any extra states within the modelled formal specification of a program.|    No        |    Yes   |
 |The test cases should identify any missing transitions within the modelled formal specification of a program.       |    No        |    Yes   |
 |The test cases should identify any extra transitions within the modelled formal specification of a program. |    No        |    Yes   |
