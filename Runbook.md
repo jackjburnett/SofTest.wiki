@@ -25,6 +25,14 @@ If you recieve the error "*'mvn' is not recognized as an internal or external co
 
 # How to use SofTest  
 ## Main Menu  
+When SofTest is executed it will run in Command Line mode. The following prompt will appear "Would you like to Parse an XMDL file, Generate test cases for an XMDL file, View previous test cases, or Exit:", which allows for user input. User input is not case sensitive for this prompt. 
+The acceptable inputs for the prompt are:
+- **Parse** - This will allow you to parse an X-Machine from a file, via Parse Mode (XMDLParser.class)
+- **Test** - This will allow you to Generate tests for an X-Machine, via Test Mode (StreamX.class)
+- **Generate** - This will allow you to Generate tests for an X-Machine, via Test Mode (StreamX.class)
+- **View** - This will allow you to view previous tests, via View Mode (TestViewer.class)
+- **Exit** - This will terminate SofTest.  
+If you input an invalid input the following message will be output "Unknown command, please enter a specified functionality.". You will then be prompted again for input. 
 ## Parse Mode  
 ## Test/Generate Mode  
 ## View Mode  
